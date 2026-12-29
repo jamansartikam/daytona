@@ -54,7 +54,7 @@ jobs:
         if: steps.gate.outputs.active == 'true'
         env:
           DAYTONA_API_KEY: ${{ secrets.DAYTONA_API_KEY }}
-          SANDBOX_ID: sbx_4phLuRowqxycdV4LqrBFbw-us-east-iad-2
+          SANDBOX_ID: sbx_6khpGkctP3nEeAfNYjpXnL-eu-central-fra-1
         run: |
           python - <<'EOF'
           import os
