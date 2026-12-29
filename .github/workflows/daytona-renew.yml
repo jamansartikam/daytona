@@ -19,7 +19,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: daytona-renew-sbx_4phLuRowqxycdV4LqrBFbw-us-east-iad-2
+  group: daytona-renew-sbx_6khpGkctP3nEeAfNYjpXnL-eu-central-fra-1
   cancel-in-progress: false
 
 jobs:
